@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+text-decoration: none;
+list-style: none;
+}
+body{
+    background-color: #000000;
+}
+.container{
+    max-width: 1150px;
+    margin: 0 auto;
+}
+.header__link{
+    width: 81px;
+    height: 78px;
+}
+.nav{
+    display: flex;
+    gap: 336px;
+}
+.one{
+    display: flex;
+    gap:30px;
+    margin-top: 80px;
+}
+.header__link{
+    margin-top: 55px;
+}
+.two{
+    color: #ffffff;
+    font-family: "Inter";
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 0px 4px 5px #ffffff;
+}
+.two:nth-child(1){
+margin-right: 40px;
+}
+.two:nth-child(2){
+    margin-right: 41px;
+}
+.two:nth-child(3){
+margin-right: 47px;
+}
+.two:nth-child(4){
+margin-right: 47px;
+}
+
+.containerrr{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.iron{
+    background-image:url(./Rectangle\ 2.png ) ;
+background-repeat: no-repeat;
+    height: 600px;
+    margin-top: 26px;
+    padding-top: 37px;
+}
+.spider{
+    width: 602px;
+    height: 75px;
+    background-color:#ffff;
+    border-radius: 30px;
+    box-shadow: 16px 18px 28px 0px white;
+    margin-left: 455px;
+}
+.three{
+    font-family: "Inter";
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+}
+.ota{
+    display: flex;
+    gap: 271px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+
+}
+.four{
+    position: relative;
+    width: 237px;
+    height: 209px;
+    box-shadow: 0px 22px 27.799999237060547px 0px rgba(255, 249, 249, 0.25);
+    background-color: rgb(50, 250, 0, 1);
+margin-top: 185px;
+
+}
+.foour{
+    position: relative;
+        width: 237px;
+    height: 209px;
+    box-shadow: 0px 22px 27.799999237060547px 0px rgba(255, 249, 249, 0.25);
+    background-color: rgb(50, 250, 0, 1);
+margin-top: 185px;
+}
+.fooour{
+    position: relative;
+        width: 237px;
+    height: 209px;
+    box-shadow: 0px 22px 27.799999237060547px 0px rgba(255, 249, 249, 0.25);
+    background-color: rgb(50, 250, 0, 1);
+margin-top: 185px;
+}
+.five{
+   position:absolute; 
+bottom: 100px;
+left: 113px;
+    width: 237px;
+    height: 209px;
+    box-shadow: 0px 18px 26.5px 0px rgba(251, 0, 0, 0.25);
+    background-color: #ff0000;
+  
+}
+
+.six{
+    position: absolute;
+bottom: 100px;
+right: -86px;
+    width: 411px;
+    height: 209px;
+    border-radius: 100px;
+     box-shadow: 0px 18px 26.5px 0px rgba(251, 0, 0, 0.25);
+    background-color: #ff0000;
+}
+.seven{
+    position: absolute;
+    right: 113px;
+bottom: 100px;
+z-index: 5px;
+      width: 237px;
+    height: 209px;
+    box-shadow: 0px 18px 26.5px 0px rgba(251, 0, 0, 0.25);
+    background-color: #ff0000;
+}
+.rodri{
+    font-family: "Inter";
+    font-size: 24px;
+    font-weight: 700;
+
+    color: rgba(255, 6, 6, 1);
+    text-align: center;
+    margin-top: 146px;
+    margin-right: 49px;
+}
+
+.pedri{
+    font-family: "Inter";
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    color: #ffff;
+     text-shadow: 0px 4px 5px white;
+    margin-top: 84px;
+    margin-right: 0px;
+}
+.peddri{
+   font-family: "Inter";
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    color: #ffff;
+    text-shadow: 0px 4px 5px white;
+    margin-top: 84px;
+    margin-right: 45px; 
+}
+
+
+.lewa{
+    width: 602px;
+    height: 75px;
+    background-color: #ffff;
+    border-radius: 30px;
+    margin-top: 79px;
+    margin-left:456px ;
+    box-shadow: 16px 18px 28px 0px white;
+}
+.gavi{
+    font-family: "Inter";
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+}
+.messi{
+    display: flex; 
+    gap: 88px;
+    justify-content: center;
+    margin-top: 127px;
+    
+}
+.yamal{
+    width: 368px;
+    height: 332px;
+    background-color: rgba(123, 37, 37, 1);
+    
+}
+.rafa{
+    font-family: "Inter";
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffff;
+    text-shadow: 0px 4px 5px white;
+    text-align: center;
+    margin-top: 50px;
+}
+.ters{
+    font-family: "Inter";
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffff;
+    text-align: center;
+    margin-top: 70px;
+ 
+    
+}
+.garcia{
+    margin-top: 87px;
+    margin-left: 26px;
+    width: 316px;
+    height: 106px;
+    background-color: #ffff;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 2px;
+
+}
+.cubarsi{
+    width: 65px;
+    height: 65px;
+    background-color: red;
+}
+.balde{
+    position:relative;
+    top: 20px;
+    left: 20px;
+    width: 65px;
+    height: 65px;
+    background-color: green;
+}
+.neymar{
+    position: relative;
+    width: 312px;
+    height: 193px;
+    background-color: #ffff;
+    margin-top: 35px;
+    margin-left: auto;
+    margin-right: auto;
+padding-top: 30px;
+
+
+display: flex;
+justify-content: center;
+gap: 2px;
+}
+.doue{
+    width: 80px;
+    height: 80px;
+    background-color: red;
+}
+.kounde{
+width: 80px;
+height: 80px;
+background-color: green;
+position: absolute;
+top: 40px;
+left: 45px;
+
+}
+
+.navigation{
+    display: flex;
+    gap: 709px;
+}
+.man{
+    display: flex;
+    gap: 68px;
+}
+.images{
+    margin-top: 60px;
+}
+.beach{
+    font-family: "Inter";
+font-size: 24px;
+font-weight: 700;
+color: #ffff;
+text-shadow: 0px 4px 6px white;
+    margin-top: 79px;
+}
+.beach:nth-child(1){
+margin-right: 25px;
+}
+
+
+.containerr{
+    max-width: 1300px;
+    margin: 0 auto;
+}
